@@ -1,0 +1,18 @@
+<!DOCTYPE html> 
+ <html> 
+ <head><title>Latihan Perulangan</title></head> 
+ <body> 
+   <h2>Daftar Nama Temen Sekelas</h2> 
+   <ul id="daftar-matkul"> 
+     <!-- Konten akan diisi oleh JavaScript --> 
+   </ul> 
+   
+   <script> 
+     var matkul = ["Naila Agustina", "Ainun Zaila", "Helwina Destiana Putri", "Sarah Nursiana Poushter","Nue Islamia", "Ariel Agnibrata Rufit", "Muhammad Taufik", "Muhammad Ruaifih Abrar"]; 
+     var daftarElement = document.getElementById("daftar-matkul"); 
+     for (let i = 0; i < matkul.length; i++) { 
+       daftarElement.innerHTML += "<li>" + matkul[i] + "</li>"; 
+     } 
+   </script> 
+ </body> 
+ </html>
